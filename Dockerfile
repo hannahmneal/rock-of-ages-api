@@ -36,3 +36,5 @@ EXPOSE 8000
 
 # Command to run scripts using the pipenv environment
 CMD ["pipenv", "run", "bash", "-c", "sed -i 's/\r$//' seed_database.sh && ./seed_database.sh && python manage.py runserver 0.0.0.0:8000"]
+
+# left port: computer | right port: docker
